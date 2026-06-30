@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+
+# Pytest
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# Generated Output
+output/*.json
+
+# Python cache
+*.egg-info/

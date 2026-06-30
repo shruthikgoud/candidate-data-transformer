@@ -1,0 +1,25 @@
+John Smith
+
+Email: john.smith@gmail.com
+Phone: +91 9876543210
+
+Headline:
+Backend Software Engineer
+
+Skills:
+Python
+Java
+React
+Docker
+SQL
+
+Experience:
+Software Engineer | Google | Jan 2022 - Present
+
+Education:
+B.Tech in Computer Science
+XYZ University
+2022
+
+Portfolio:
+https://github.com/johnsmith

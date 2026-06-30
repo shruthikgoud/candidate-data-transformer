@@ -1,0 +1,6 @@
+{
+  "fields":["full_name","phones"],
+  "rename":{"phones":"mobile_numbers"},
+  "include_confidence": false,
+  "include_provenance": false
+}

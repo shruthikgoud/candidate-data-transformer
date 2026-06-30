@@ -1,0 +1,5 @@
+pandas
+pydantic
+phonenumbers
+python-dateutil
+pytest
